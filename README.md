@@ -1,4 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:9333EA&height=220&section=header&text=Gabriela%20Nunes&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedora%20de%20Software&descSize=18&descAlignY=60&animation=twinkling)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:9333EA&height=220&section=header&text=Gabriela%20Nunes&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedora%20de%20Software&descSize=18&descAlignY=60&animation=twinkling" width="100%" />
+</p>
 
 <h3 align="center">Software Development | Web | Mobile | Backend | Cloud | AI</h3>
 
@@ -75,6 +77,7 @@ Tenho interesse em desenvolvimento backend, arquitetura de software, computaçã
 Atuação no desenvolvimento e na evolução de um sistema de gestão educacional, participando de atividades de implementação, manutenção e melhoria de funcionalidades.
 
 **Atividades desenvolvidas:**
+
 - Investigação de inconsistências e problemas funcionais.
 - Análise de dados e comportamentos do sistema.
 - Implementação de correções e melhorias.
@@ -91,6 +94,7 @@ Participação no desenvolvimento do Cliente Social do The Candidate, um jogo si
 Minha atuação está concentrada no módulo Social, contribuindo para a evolução de funcionalidades e recursos que fazem parte da experiência dos usuários.
 
 **Atividades desenvolvidas:**
+
 - Implementação e evolução de funcionalidades do módulo Social.
 - Desenvolvimento de recursos no painel administrativo.
 - Melhorias em fluxos relacionados a influenciadores.
@@ -120,15 +124,23 @@ Alura
 **Inglês**  
 Curso em andamento
 
+---
+
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabrielanunesp&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielanunesp&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=gabrielanunesp&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gabrielanunesp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=gabrielanunesp&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielanunesp">
+    <img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -137,4 +149,6 @@ Curso em andamento
   <strong>CODIFICAR • CONSTRUIR • TRANSFORMAR</strong>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:9333EA&height=100&section=footer" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:9333EA&height=100&section=footer" width="100%" />
+</p>
